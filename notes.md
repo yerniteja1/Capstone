@@ -30,6 +30,7 @@ The two failed gates are *data/generator* limitations, not bugs (§9). I reporte
 ├── features.py        build_data.py    sql/queries.sql
 ├── train_churn.py     segment_and_spend.py
 ├── llm_client.py      support_copilot.py   copilot.py
+├── tests/test_pipeline.py   tests/conftest.py
 ├── data/{raw,clean,policies}/   data/tataplay.db
 └── outputs/
 ```
@@ -129,6 +130,7 @@ python train_churn.py              # Part B   (~2.5 min)
 python segment_and_spend.py        # Part C
 python support_copilot.py          # Part D 1-3
 python copilot.py                  # Part D 4
+python -m pytest -q                # 20 pass + 2 xfail (the two documented gate failures)
 git status --short                 # generate_data.py / mock_llm.py must show no modification
 ```
 
@@ -146,6 +148,21 @@ Verify afterwards:
 | Total runtime | ~3 min |
 
 Commit with `git add -A && git commit`; push to a single public `main` only when you decide to (not done here).
+
+## 8b. Automated tests (`tests/`)
+
+`python -m pytest -q` (from the repo root, after running the pipeline). Tests read the generated artifacts and never retrain, so they take ~3 s. Expected: **20 passed, 2 xfailed**.
+
+| Area | What is checked |
+|---|---|
+| Hygiene | required files exist; `generate_data.py`/`mock_llm.py` have no git diff; README sections in the required order |
+| Part A | 2,400 / 12,985 clean rows, unique IDs, 7 ages left missing (no imputation); SQL: 76 never-successful subscribers, TP00010 total 2,490 |
+| Part B | split 1440/480/480 and churners 308/103/103; 45-combo/225-fit forest grid; leakage columns absent from features (12 numeric + 4 categorical); `test_scores.csv` schema/480 rows; reloaded model reproduces saved scores; cost ≤ 74,160 and recall ≥ 0.55 |
+| Part C | segment/priority shapes, Premium and At-Risk present, priority sorted by risk and drawn from the test set; hand centroid distance == `predict` |
+| Part D | 401/404 errors, 429 retry (33 posts, 3 recovered, 4th failure raises), truncation `finish_reason`; 150 classifications with valid labels; extraction keeps all 150 tickets in order, validates, coerces `"true"`, never raises on garbage (`manual_review`); chunking arithmetic; RAG 16 rows, 4 unanswerable get the exact fallback, no answerable rejected, top-3 hit always; briefs validate, band and offer follow the policy rule; policy rule table |
+| Expected failures (`xfail`) | `test_f1_bar` (F1 ≥ 0.50) and `test_priority_churners_gate` (≥ 9 churners). If you improve the model and they start passing, pytest reports XPASS — then delete the `xfail` marks and update README/§0/§9. |
+
+`tests/conftest.py` puts the repo root on `sys.path`. Tests that import `llm_client` also reset the shared mock state themselves. If you rebuild with different data or library versions, count-based assertions (e.g. 12,985 rows, 76 subscribers) are the first to flag the difference.
 
 ## 9. Known gaps, mismatches and why
 

@@ -8,3 +8,4 @@ pydantic==2.14.4
 langchain-core==1.7.7
 chromadb==1.5.9
 requests
+pytest>=8

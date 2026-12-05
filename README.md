@@ -24,6 +24,7 @@ python train_churn.py          # Part B (~2.5 min: 225-fit forest grid)
 python segment_and_spend.py    # Part C
 python support_copilot.py      # Part D: client demos, tickets, RAG
 python copilot.py              # Part D: retention briefs
+python -m pytest -q            # 20 passed, 2 xfailed (the two documented gate misses)
 ```
 
 * Embedding backend: default is an offline, deterministic hashed-TF-IDF embedder (no download). `EMBEDDING_BACKEND=onnx python support_copilot.py` uses Chroma's MiniLM ONNX model instead (one-time ~80 MB download; not available in the build environment, so **not used for any reported number**).
