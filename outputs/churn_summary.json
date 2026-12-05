@@ -1,0 +1,227 @@
+{
+  "split": {
+    "train": 1440,
+    "val": 480,
+    "test": 480
+  },
+  "churners": {
+    "train": 308,
+    "val": 103,
+    "test": 103
+  },
+  "leakage": {
+    "valid_f1": 0.018518518518518517,
+    "leaky_f1": 0.018867924528301886
+  },
+  "baselines": {
+    "logistic_regression": {
+      "val_f1": 0.08928571428571429,
+      "val_recall": 0.04854368932038835,
+      "val_precision": 0.5555555555555556,
+      "val_accuracy": 0.7875
+    },
+    "decision_tree_unrestricted": {
+      "val_f1": 0.3125,
+      "val_recall": 0.33980582524271846,
+      "val_precision": 0.2892561983471074,
+      "val_accuracy": 0.6791666666666667
+    },
+    "random_forest_baseline": {
+      "val_f1": 0.034482758620689655,
+      "val_recall": 0.019417475728155338,
+      "val_precision": 0.15384615384615385,
+      "val_accuracy": 0.7666666666666667
+    }
+  },
+  "depth_sweep": [
+    {
+      "depth": 1,
+      "train_accuracy": 0.7861111111111111,
+      "val_f1": 0.0
+    },
+    {
+      "depth": 2,
+      "train_accuracy": 0.7861111111111111,
+      "val_f1": 0.0
+    },
+    {
+      "depth": 3,
+      "train_accuracy": 0.7868055555555555,
+      "val_f1": 0.0
+    },
+    {
+      "depth": 4,
+      "train_accuracy": 0.7895833333333333,
+      "val_f1": 0.05454545454545454
+    },
+    {
+      "depth": 5,
+      "train_accuracy": 0.8020833333333334,
+      "val_f1": 0.08333333333333333
+    },
+    {
+      "depth": 6,
+      "train_accuracy": 0.8201388888888889,
+      "val_f1": 0.06611570247933884
+    },
+    {
+      "depth": 7,
+      "train_accuracy": 0.8347222222222223,
+      "val_f1": 0.07936507936507936
+    },
+    {
+      "depth": 8,
+      "train_accuracy": 0.85,
+      "val_f1": 0.14492753623188406
+    },
+    {
+      "depth": 9,
+      "train_accuracy": 0.8666666666666667,
+      "val_f1": 0.2289156626506024
+    },
+    {
+      "depth": 10,
+      "train_accuracy": 0.8833333333333333,
+      "val_f1": 0.22485207100591717
+    }
+  ],
+  "cv": {
+    "lr_best": {
+      "C": 1.0
+    },
+    "lr_cv_f1": 0.08759591285907076,
+    "rf_best": {
+      "n_estimators": 100,
+      "max_depth": null,
+      "min_samples_split": 2,
+      "min_samples_leaf": 1,
+      "max_features": "sqrt"
+    },
+    "rf_cv_f1": 0.07206368646662584,
+    "lr_grid": 5,
+    "rf_grid": 45,
+    "rf_fits": 225
+  },
+  "val_costs": {
+    "lr": 73200.0,
+    "rf": 66300.0
+  },
+  "imputer_scaler_stats": {
+    "numeric_medians": {
+      "age": 44.0,
+      "tenure_months": 20.0,
+      "weekly_viewing_hours": 20.5,
+      "monthly_recharge_inr": 641.0,
+      "successful_recharge_count": 5.0,
+      "failed_recharge_count": 0.0,
+      "days_since_last_successful_recharge": 26.0,
+      "recharge_frequency": 0.8333333333333334,
+      "avg_recharge_amount": 648.0016666666667,
+      "max_recharge_amount": 1066.02,
+      "total_recharge_amount": 3537.12,
+      "failed_recharge_rate": 0.0
+    },
+    "numeric_means": {
+      "age": 44.22291666666667,
+      "tenure_months": 20.62152777777778,
+      "weekly_viewing_hours": 20.607291666666665,
+      "monthly_recharge_inr": 648.4611111111111,
+      "successful_recharge_count": 4.639583333333333,
+      "failed_recharge_count": 0.6305555555555555,
+      "days_since_last_successful_recharge": 32.52430555555556,
+      "recharge_frequency": 0.9,
+      "avg_recharge_amount": 643.4395219273589,
+      "max_recharge_amount": 1006.64975,
+      "total_recharge_amount": 3537.6019722222222,
+      "failed_recharge_rate": 0.11376653439153439
+    }
+  },
+  "top5_importances": [
+    [
+      "monthly_recharge_inr",
+      0.09077048012769211
+    ],
+    [
+      "max_recharge_amount",
+      0.09024665351220294
+    ],
+    [
+      "weekly_viewing_hours",
+      0.08914276982809353
+    ],
+    [
+      "total_recharge_amount",
+      0.08436868902084703
+    ],
+    [
+      "avg_recharge_amount",
+      0.07993263610233707
+    ]
+  ],
+  "lr_top_coefficients": [
+    [
+      "total_recharge_amount",
+      -0.730988141799046
+    ],
+    [
+      "failed_recharge_rate",
+      -0.645819337532209
+    ],
+    [
+      "failed_recharge_count",
+      0.5980575533157434
+    ],
+    [
+      "avg_recharge_amount",
+      0.584643967278382
+    ],
+    [
+      "monthly_recharge_inr",
+      -0.5350829159930871
+    ]
+  ],
+  "acceptance": {
+    "cost_le_74160": true,
+    "recall_ge_055": true,
+    "f1_ge_050": false
+  },
+  "n_features": 30,
+  "numeric_features": [
+    "age",
+    "tenure_months",
+    "weekly_viewing_hours",
+    "monthly_recharge_inr",
+    "successful_recharge_count",
+    "failed_recharge_count",
+    "days_since_last_successful_recharge",
+    "recharge_frequency",
+    "avg_recharge_amount",
+    "max_recharge_amount",
+    "total_recharge_amount",
+    "failed_recharge_rate"
+  ],
+  "categorical_features": [
+    "city",
+    "gender",
+    "plan_id",
+    "auto_renew"
+  ],
+  "selected_model": "random_forest",
+  "selected_threshold": 0.15000000000000002,
+  "test_results": {
+    "test_f1": 0.460093896713615,
+    "test_recall": 0.9514563106796117,
+    "test_precision": 0.30340557275541796,
+    "test_accuracy": 0.5208333333333334,
+    "test_cost": 73500,
+    "confusion": {
+      "tn": 152,
+      "fp": 225,
+      "fn": 5,
+      "tp": 98
+    },
+    "no_action_cost": 123600,
+    "everyone_cost": 113100,
+    "threshold": 0.15000000000000002
+  }
+}

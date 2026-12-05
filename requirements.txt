@@ -1,0 +1,10 @@
+# Tested with Python 3.10.12 (plan suggests 3.11/3.12; any of them works with these packages)
+pandas==2.2.2
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.6.1
+joblib==1.4.2
+pydantic==2.14.4
+langchain-core==1.7.7
+chromadb==1.5.9
+requests

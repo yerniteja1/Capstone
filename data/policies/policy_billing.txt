@@ -1,0 +1,6 @@
+Tata Play Billing Policy
+1. Failed recharges are retried automatically within 24 hours.
+2. Customers may request a refund for duplicate charges within 30 days.
+3. Unsuccessful recharge amounts are credited back to the original payment method.
+4. Auto-renewal can be disabled at any time from the account settings.
+5. Late payment fees apply after the due date plus a 7-day grace period.

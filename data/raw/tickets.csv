@@ -1,0 +1,151 @@
+ticket_id,subscriber_id,subject,description,created_at,priority
+T0001,TP02149,Recharge failed,Internet keeps disconnecting.,2026-01-13,Low
+T0002,TP00984,Billing dispute,Please close my account.,2026-02-02,Low
+T0003,TP00624,Service interruption,No signal since this morning.,2026-01-06,High
+T0004,TP00855,Remote control problem,Wrong amount charged on my card.,2026-03-03,Low
+T0005,TP00777,Account closure,No signal since this morning.,2026-01-03,Medium
+T0006,TP01907,Internet connectivity,Set-top box is frozen.,2026-02-12,High
+T0007,TP00022,Remote control problem,No signal since this morning.,2026-02-22,Medium
+T0008,TP00550,Internet connectivity,Requesting a new connection.,2026-02-11,Medium
+T0009,TP00566,Service interruption,Internet keeps disconnecting.,2026-02-10,Medium
+T0010,TP01984,Billing dispute,No signal since this morning.,2026-02-26,Medium
+T0011,TP02202,Account closure,Please close my account.,2026-03-27,Low
+T0012,TP00884,Plan upgrade request,No signal since this morning.,2026-01-02,Low
+T0013,TP00185,Channel not working,Set-top box is frozen.,2026-02-01,Low
+T0014,TP00076,New connection request,Remote is not responding.,2026-02-28,Medium
+T0015,TP01479,Recharge failed,Set-top box is frozen.,2026-01-06,Medium
+T0016,TP01108,Internet connectivity,Wrong amount charged on my card.,2026-02-09,Low
+T0017,TP01559,New connection request,Remote is not responding.,2026-03-20,High
+T0018,TP00660,Channel not working,Set-top box is frozen.,2026-03-02,Medium
+T0019,TP01543,Account closure,Please close my account.,2026-03-25,Low
+T0020,TP01082,Service interruption,Requesting a new connection.,2026-02-16,High
+T0021,TP00024,Set-top box issue,Some channels are missing.,2026-03-24,High
+T0022,TP00048,Plan upgrade request,Internet keeps disconnecting.,2026-03-04,High
+T0023,TP01158,Recharge failed,Recharge did not reflect in account.,2026-03-24,High
+T0024,TP00661,Service interruption,Wrong amount charged on my card.,2026-02-14,Low
+T0025,TP01906,Service interruption,Wrong amount charged on my card.,2026-03-21,Medium
+T0026,TP00537,Plan upgrade request,Want to upgrade to premium plan.,2026-03-01,High
+T0027,TP00804,Service interruption,Want to upgrade to premium plan.,2026-03-19,Medium
+T0028,TP01193,Set-top box issue,Set-top box is frozen.,2026-03-20,High
+T0029,TP00057,Recharge failed,Some channels are missing.,2026-01-05,Medium
+T0030,TP01312,Plan upgrade request,Set-top box is frozen.,2026-03-26,High
+T0031,TP00260,Internet connectivity,Some channels are missing.,2026-02-26,Medium
+T0032,TP01623,Set-top box issue,Please close my account.,2026-03-20,Low
+T0033,TP01676,Remote control problem,Some channels are missing.,2026-03-01,High
+T0034,TP00978,Set-top box issue,Some channels are missing.,2026-02-15,Low
+T0035,TP00940,Plan upgrade request,Remote is not responding.,2026-03-25,High
+T0036,TP01451,Channel not working,Wrong amount charged on my card.,2026-02-27,Low
+T0037,TP01440,Channel not working,Some channels are missing.,2026-02-05,Low
+T0038,TP01645,Set-top box issue,Recharge did not reflect in account.,2026-01-13,Low
+T0039,TP00336,Remote control problem,Some channels are missing.,2026-01-05,Medium
+T0040,TP00905,Plan upgrade request,Recharge did not reflect in account.,2026-02-26,Low
+T0041,TP00072,New connection request,Some channels are missing.,2026-02-22,Low
+T0042,TP00968,Channel not working,No signal since this morning.,2026-02-28,Low
+T0043,TP01074,Service interruption,Some channels are missing.,2026-01-31,Medium
+T0044,TP01795,New connection request,Remote is not responding.,2026-03-16,Low
+T0045,TP02170,Plan upgrade request,Set-top box is frozen.,2026-01-17,Medium
+T0046,TP01267,Plan upgrade request,Requesting a new connection.,2026-01-27,Medium
+T0047,TP01408,Plan upgrade request,Internet keeps disconnecting.,2026-02-07,Medium
+T0048,TP00261,Channel not working,Please close my account.,2026-01-02,Low
+T0049,TP02175,Recharge failed,Recharge did not reflect in account.,2026-02-07,Low
+T0050,TP00635,Plan upgrade request,Wrong amount charged on my card.,2026-03-01,High
+T0051,TP00731,Service interruption,Some channels are missing.,2026-01-02,High
+T0052,TP00315,Internet connectivity,Recharge did not reflect in account.,2026-03-20,High
+T0053,TP02282,Channel not working,Some channels are missing.,2026-01-26,Medium
+T0054,TP00879,Service interruption,No signal since this morning.,2026-03-02,Low
+T0055,TP01273,Billing dispute,Want to upgrade to premium plan.,2026-02-10,Medium
+T0056,TP00791,New connection request,Want to upgrade to premium plan.,2026-02-13,High
+T0057,TP00333,New connection request,Some channels are missing.,2026-01-12,Medium
+T0058,TP01493,Plan upgrade request,Want to upgrade to premium plan.,2026-01-20,Low
+T0059,TP01616,Set-top box issue,Some channels are missing.,2026-01-10,High
+T0060,TP00091,Billing dispute,Recharge did not reflect in account.,2026-01-18,Low
+T0061,TP01584,Set-top box issue,Some channels are missing.,2026-03-21,Medium
+T0062,TP00118,Account closure,Want to upgrade to premium plan.,2026-01-28,Low
+T0063,TP01483,Account closure,Internet keeps disconnecting.,2026-03-09,Low
+T0064,TP01751,Account closure,Requesting a new connection.,2026-03-08,Medium
+T0065,TP01429,New connection request,Some channels are missing.,2026-03-06,High
+T0066,TP00997,Channel not working,Internet keeps disconnecting.,2026-01-17,Medium
+T0067,TP00948,Channel not working,Some channels are missing.,2026-01-12,Medium
+T0068,TP00863,Set-top box issue,Set-top box is frozen.,2026-02-10,Low
+T0069,TP00175,Internet connectivity,Want to upgrade to premium plan.,2026-02-16,Low
+T0070,TP02367,New connection request,Want to upgrade to premium plan.,2026-01-10,Medium
+T0071,TP01018,Internet connectivity,Set-top box is frozen.,2026-01-27,Medium
+T0072,TP01695,Service interruption,Wrong amount charged on my card.,2026-02-14,High
+T0073,TP01594,Billing dispute,Recharge did not reflect in account.,2026-03-19,Medium
+T0074,TP00848,Remote control problem,Set-top box is frozen.,2026-02-12,Low
+T0075,TP01788,Billing dispute,Some channels are missing.,2026-02-14,Low
+T0076,TP00953,Recharge failed,Please close my account.,2026-02-03,Low
+T0077,TP00585,Internet connectivity,Wrong amount charged on my card.,2026-01-18,Medium
+T0078,TP00829,Remote control problem,Wrong amount charged on my card.,2026-01-31,High
+T0079,TP01738,Account closure,Internet keeps disconnecting.,2026-01-21,Medium
+T0080,TP01446,Service interruption,Please close my account.,2026-02-23,Low
+T0081,TP02019,Service interruption,Requesting a new connection.,2026-01-07,Medium
+T0082,TP00608,Plan upgrade request,Remote is not responding.,2026-01-26,High
+T0083,TP02368,Account closure,Want to upgrade to premium plan.,2026-02-28,Low
+T0084,TP01650,Service interruption,No signal since this morning.,2026-01-07,Low
+T0085,TP02325,Remote control problem,Want to upgrade to premium plan.,2026-01-12,High
+T0086,TP02276,Set-top box issue,Set-top box is frozen.,2026-01-20,High
+T0087,TP00985,Remote control problem,Requesting a new connection.,2026-02-16,Low
+T0088,TP01385,Remote control problem,Want to upgrade to premium plan.,2026-03-24,Medium
+T0089,TP00155,Internet connectivity,Recharge did not reflect in account.,2026-03-12,Low
+T0090,TP01051,Remote control problem,Wrong amount charged on my card.,2026-02-17,Low
+T0091,TP01003,Set-top box issue,Want to upgrade to premium plan.,2026-03-04,Low
+T0092,TP01616,Channel not working,Set-top box is frozen.,2026-01-31,Low
+T0093,TP01617,Internet connectivity,Want to upgrade to premium plan.,2026-01-09,Medium
+T0094,TP00090,Account closure,Recharge did not reflect in account.,2026-02-14,High
+T0095,TP00666,Service interruption,Set-top box is frozen.,2026-03-06,High
+T0096,TP00664,Billing dispute,Wrong amount charged on my card.,2026-03-05,High
+T0097,TP00368,Recharge failed,No signal since this morning.,2026-02-14,Low
+T0098,TP01449,Set-top box issue,Please close my account.,2026-03-13,Medium
+T0099,TP00672,Recharge failed,Some channels are missing.,2026-03-28,High
+T0100,TP00042,Billing dispute,Internet keeps disconnecting.,2026-03-11,Low
+T0101,TP02047,Remote control problem,Recharge did not reflect in account.,2026-01-19,High
+T0102,TP01746,New connection request,Set-top box is frozen.,2026-01-14,Low
+T0103,TP00093,Remote control problem,Wrong amount charged on my card.,2026-02-14,Medium
+T0104,TP02386,Remote control problem,Remote is not responding.,2026-02-11,Medium
+T0105,TP01073,Set-top box issue,Set-top box is frozen.,2026-02-22,Low
+T0106,TP00087,Channel not working,Recharge did not reflect in account.,2026-01-19,High
+T0107,TP00556,Account closure,Remote is not responding.,2026-01-23,High
+T0108,TP01041,Internet connectivity,No signal since this morning.,2026-01-09,Low
+T0109,TP00738,Channel not working,Want to upgrade to premium plan.,2026-01-31,Medium
+T0110,TP00609,Remote control problem,Remote is not responding.,2026-03-01,High
+T0111,TP00444,New connection request,Wrong amount charged on my card.,2026-01-07,Low
+T0112,TP01410,Internet connectivity,Remote is not responding.,2026-03-04,Medium
+T0113,TP00641,Set-top box issue,Want to upgrade to premium plan.,2026-01-25,Medium
+T0114,TP01235,Remote control problem,Set-top box is frozen.,2026-02-06,Medium
+T0115,TP01798,Channel not working,Requesting a new connection.,2026-03-06,Low
+T0116,TP02290,Channel not working,Want to upgrade to premium plan.,2026-01-21,Low
+T0117,TP01020,Plan upgrade request,Please close my account.,2026-03-20,High
+T0118,TP01415,Set-top box issue,Want to upgrade to premium plan.,2026-01-11,Medium
+T0119,TP01573,Service interruption,Set-top box is frozen.,2026-02-15,High
+T0120,TP00364,Recharge failed,Some channels are missing.,2026-01-19,High
+T0121,TP00588,Billing dispute,Set-top box is frozen.,2026-03-01,Medium
+T0122,TP00477,Billing dispute,Some channels are missing.,2026-03-24,High
+T0123,TP00587,Plan upgrade request,Please close my account.,2026-01-10,Medium
+T0124,TP00211,Plan upgrade request,Remote is not responding.,2026-01-24,High
+T0125,TP01467,Recharge failed,Want to upgrade to premium plan.,2026-03-05,Low
+T0126,TP01375,Internet connectivity,Please close my account.,2026-02-28,Low
+T0127,TP01318,Account closure,Remote is not responding.,2026-02-07,High
+T0128,TP00552,Plan upgrade request,Internet keeps disconnecting.,2026-02-26,Medium
+T0129,TP02301,Recharge failed,Recharge did not reflect in account.,2026-01-12,Low
+T0130,TP00542,Internet connectivity,Want to upgrade to premium plan.,2026-03-26,High
+T0131,TP00366,Account closure,Wrong amount charged on my card.,2026-01-15,Low
+T0132,TP00288,Billing dispute,Requesting a new connection.,2026-01-12,Low
+T0133,TP01233,Channel not working,Wrong amount charged on my card.,2026-01-30,Medium
+T0134,TP00289,Remote control problem,Recharge did not reflect in account.,2026-01-23,High
+T0135,TP02045,Billing dispute,No signal since this morning.,2026-02-28,High
+T0136,TP00921,Account closure,Internet keeps disconnecting.,2026-01-28,Medium
+T0137,TP01997,Channel not working,Want to upgrade to premium plan.,2026-01-09,High
+T0138,TP00225,Channel not working,Wrong amount charged on my card.,2026-02-02,Medium
+T0139,TP01409,Remote control problem,Remote is not responding.,2026-03-27,High
+T0140,TP00357,New connection request,Wrong amount charged on my card.,2026-02-06,Medium
+T0141,TP00688,Plan upgrade request,Please close my account.,2026-01-06,High
+T0142,TP02016,New connection request,Some channels are missing.,2026-01-18,High
+T0143,TP00983,Billing dispute,Some channels are missing.,2026-03-08,High
+T0144,TP01467,Set-top box issue,Remote is not responding.,2026-01-12,Low
+T0145,TP00239,Set-top box issue,No signal since this morning.,2026-01-21,Medium
+T0146,TP00137,Set-top box issue,Wrong amount charged on my card.,2026-03-13,Low
+T0147,TP01245,Set-top box issue,Remote is not responding.,2026-03-08,Medium
+T0148,TP01958,Billing dispute,Set-top box is frozen.,2026-03-05,Low
+T0149,TP00395,Account closure,Please close my account.,2026-02-11,Low
+T0150,TP02353,Recharge failed,No signal since this morning.,2026-02-14,Low

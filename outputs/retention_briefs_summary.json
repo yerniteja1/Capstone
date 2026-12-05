@@ -1,0 +1,18 @@
+{
+  "briefs": 15,
+  "valid_schema": 15,
+  "policy_rule_correct": 15,
+  "generated_by": {
+    "rule_fallback": 15
+  },
+  "risk_bands": {
+    "High": 15
+  },
+  "offers": {
+    "free_addon": 12,
+    "loyalty_discount": 3
+  },
+  "first_attempt_errors_sample": {
+    "1 validation error for RetentionBrief": 15
+  }
+}

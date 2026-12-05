@@ -1,0 +1,6 @@
+Tata Play Escalation Policy
+1. Tier 1 support handles basic billing and service queries.
+2. Tier 2 support handles technical faults and device replacements.
+3. Unresolved tickets after 72 hours escalate to Tier 3.
+4. Retention offers above 20 percent require manager approval.
+5. Escalation decisions are recorded in the ticket system.

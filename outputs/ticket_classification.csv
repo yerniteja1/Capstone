@@ -1,0 +1,151 @@
+ticket_id,subject,description,weak_label,zero_shot_label,few_shot_label,gold_label_from_subject
+T0001,Recharge failed,Internet keeps disconnecting.,Billing,Billing,Billing,Recharge
+T0002,Billing dispute,Please close my account.,Billing,Billing,Billing,Billing
+T0003,Service interruption,No signal since this morning.,Technical,Technical,Technical,Technical
+T0004,Remote control problem,Wrong amount charged on my card.,Billing,Billing,Billing,Technical
+T0005,Account closure,No signal since this morning.,Technical,Technical,Technical,Account
+T0006,Internet connectivity,Set-top box is frozen.,Technical,Technical,Technical,Technical
+T0007,Remote control problem,No signal since this morning.,Technical,Technical,Technical,Technical
+T0008,Internet connectivity,Requesting a new connection.,Technical,Technical,Technical,Technical
+T0009,Service interruption,Internet keeps disconnecting.,Technical,Technical,Technical,Technical
+T0010,Billing dispute,No signal since this morning.,Billing,Billing,Billing,Billing
+T0011,Account closure,Please close my account.,Account,Account,Account,Account
+T0012,Plan upgrade request,No signal since this morning.,Technical,Technical,Technical,Account
+T0013,Channel not working,Set-top box is frozen.,Technical,Technical,Technical,Technical
+T0014,New connection request,Remote is not responding.,Technical,Technical,Technical,Account
+T0015,Recharge failed,Set-top box is frozen.,Billing,Billing,Billing,Recharge
+T0016,Internet connectivity,Wrong amount charged on my card.,Billing,Billing,Billing,Technical
+T0017,New connection request,Remote is not responding.,Technical,Technical,Technical,Account
+T0018,Channel not working,Set-top box is frozen.,Technical,Technical,Technical,Technical
+T0019,Account closure,Please close my account.,Account,Account,Account,Account
+T0020,Service interruption,Requesting a new connection.,Account,Account,Account,Technical
+T0021,Set-top box issue,Some channels are missing.,Technical,Technical,Technical,Technical
+T0022,Plan upgrade request,Internet keeps disconnecting.,Technical,Technical,Technical,Account
+T0023,Recharge failed,Recharge did not reflect in account.,Billing,Billing,Billing,Recharge
+T0024,Service interruption,Wrong amount charged on my card.,Billing,Billing,Billing,Technical
+T0025,Service interruption,Wrong amount charged on my card.,Billing,Billing,Billing,Technical
+T0026,Plan upgrade request,Want to upgrade to premium plan.,Account,Account,Account,Account
+T0027,Service interruption,Want to upgrade to premium plan.,Account,Account,Account,Technical
+T0028,Set-top box issue,Set-top box is frozen.,Technical,Technical,Technical,Technical
+T0029,Recharge failed,Some channels are missing.,Billing,Billing,Billing,Recharge
+T0030,Plan upgrade request,Set-top box is frozen.,Technical,Technical,Technical,Account
+T0031,Internet connectivity,Some channels are missing.,Technical,Technical,Technical,Technical
+T0032,Set-top box issue,Please close my account.,Technical,Technical,Technical,Technical
+T0033,Remote control problem,Some channels are missing.,Technical,Technical,Technical,Technical
+T0034,Set-top box issue,Some channels are missing.,Technical,Technical,Technical,Technical
+T0035,Plan upgrade request,Remote is not responding.,Technical,Technical,Technical,Account
+T0036,Channel not working,Wrong amount charged on my card.,Billing,Billing,Billing,Technical
+T0037,Channel not working,Some channels are missing.,Technical,Technical,Technical,Technical
+T0038,Set-top box issue,Recharge did not reflect in account.,Billing,Billing,Billing,Technical
+T0039,Remote control problem,Some channels are missing.,Technical,Technical,Technical,Technical
+T0040,Plan upgrade request,Recharge did not reflect in account.,Billing,Billing,Billing,Account
+T0041,New connection request,Some channels are missing.,Technical,Technical,Technical,Account
+T0042,Channel not working,No signal since this morning.,Technical,Technical,Technical,Technical
+T0043,Service interruption,Some channels are missing.,Technical,Technical,Technical,Technical
+T0044,New connection request,Remote is not responding.,Technical,Technical,Technical,Account
+T0045,Plan upgrade request,Set-top box is frozen.,Technical,Technical,Technical,Account
+T0046,Plan upgrade request,Requesting a new connection.,Account,Account,Account,Account
+T0047,Plan upgrade request,Internet keeps disconnecting.,Technical,Technical,Technical,Account
+T0048,Channel not working,Please close my account.,Technical,Technical,Technical,Technical
+T0049,Recharge failed,Recharge did not reflect in account.,Billing,Billing,Billing,Recharge
+T0050,Plan upgrade request,Wrong amount charged on my card.,Billing,Billing,Billing,Account
+T0051,Service interruption,Some channels are missing.,Technical,Technical,Technical,Technical
+T0052,Internet connectivity,Recharge did not reflect in account.,Billing,Billing,Billing,Technical
+T0053,Channel not working,Some channels are missing.,Technical,Technical,Technical,Technical
+T0054,Service interruption,No signal since this morning.,Technical,Technical,Technical,Technical
+T0055,Billing dispute,Want to upgrade to premium plan.,Billing,Billing,Billing,Billing
+T0056,New connection request,Want to upgrade to premium plan.,Account,Account,Account,Account
+T0057,New connection request,Some channels are missing.,Technical,Technical,Technical,Account
+T0058,Plan upgrade request,Want to upgrade to premium plan.,Account,Account,Account,Account
+T0059,Set-top box issue,Some channels are missing.,Technical,Technical,Technical,Technical
+T0060,Billing dispute,Recharge did not reflect in account.,Billing,Billing,Billing,Billing
+T0061,Set-top box issue,Some channels are missing.,Technical,Technical,Technical,Technical
+T0062,Account closure,Want to upgrade to premium plan.,Account,Account,Account,Account
+T0063,Account closure,Internet keeps disconnecting.,Technical,Technical,Technical,Account
+T0064,Account closure,Requesting a new connection.,Account,Account,Account,Account
+T0065,New connection request,Some channels are missing.,Technical,Technical,Technical,Account
+T0066,Channel not working,Internet keeps disconnecting.,Technical,Technical,Technical,Technical
+T0067,Channel not working,Some channels are missing.,Technical,Technical,Technical,Technical
+T0068,Set-top box issue,Set-top box is frozen.,Technical,Technical,Technical,Technical
+T0069,Internet connectivity,Want to upgrade to premium plan.,Technical,Technical,Technical,Technical
+T0070,New connection request,Want to upgrade to premium plan.,Account,Account,Account,Account
+T0071,Internet connectivity,Set-top box is frozen.,Technical,Technical,Technical,Technical
+T0072,Service interruption,Wrong amount charged on my card.,Billing,Billing,Billing,Technical
+T0073,Billing dispute,Recharge did not reflect in account.,Billing,Billing,Billing,Billing
+T0074,Remote control problem,Set-top box is frozen.,Technical,Technical,Technical,Technical
+T0075,Billing dispute,Some channels are missing.,Billing,Billing,Billing,Billing
+T0076,Recharge failed,Please close my account.,Billing,Billing,Billing,Recharge
+T0077,Internet connectivity,Wrong amount charged on my card.,Billing,Billing,Billing,Technical
+T0078,Remote control problem,Wrong amount charged on my card.,Billing,Billing,Billing,Technical
+T0079,Account closure,Internet keeps disconnecting.,Technical,Technical,Technical,Account
+T0080,Service interruption,Please close my account.,Account,Account,Account,Technical
+T0081,Service interruption,Requesting a new connection.,Account,Account,Account,Technical
+T0082,Plan upgrade request,Remote is not responding.,Technical,Technical,Technical,Account
+T0083,Account closure,Want to upgrade to premium plan.,Account,Account,Account,Account
+T0084,Service interruption,No signal since this morning.,Technical,Technical,Technical,Technical
+T0085,Remote control problem,Want to upgrade to premium plan.,Technical,Technical,Technical,Technical
+T0086,Set-top box issue,Set-top box is frozen.,Technical,Technical,Technical,Technical
+T0087,Remote control problem,Requesting a new connection.,Technical,Technical,Technical,Technical
+T0088,Remote control problem,Want to upgrade to premium plan.,Technical,Technical,Technical,Technical
+T0089,Internet connectivity,Recharge did not reflect in account.,Billing,Billing,Billing,Technical
+T0090,Remote control problem,Wrong amount charged on my card.,Billing,Billing,Billing,Technical
+T0091,Set-top box issue,Want to upgrade to premium plan.,Technical,Technical,Technical,Technical
+T0092,Channel not working,Set-top box is frozen.,Technical,Technical,Technical,Technical
+T0093,Internet connectivity,Want to upgrade to premium plan.,Technical,Technical,Technical,Technical
+T0094,Account closure,Recharge did not reflect in account.,Billing,Billing,Billing,Account
+T0095,Service interruption,Set-top box is frozen.,Technical,Technical,Technical,Technical
+T0096,Billing dispute,Wrong amount charged on my card.,Billing,Billing,Billing,Billing
+T0097,Recharge failed,No signal since this morning.,Billing,Billing,Billing,Recharge
+T0098,Set-top box issue,Please close my account.,Technical,Technical,Technical,Technical
+T0099,Recharge failed,Some channels are missing.,Billing,Billing,Billing,Recharge
+T0100,Billing dispute,Internet keeps disconnecting.,Billing,Billing,Billing,Billing
+T0101,Remote control problem,Recharge did not reflect in account.,Billing,Billing,Billing,Technical
+T0102,New connection request,Set-top box is frozen.,Technical,Technical,Technical,Account
+T0103,Remote control problem,Wrong amount charged on my card.,Billing,Billing,Billing,Technical
+T0104,Remote control problem,Remote is not responding.,Technical,Technical,Technical,Technical
+T0105,Set-top box issue,Set-top box is frozen.,Technical,Technical,Technical,Technical
+T0106,Channel not working,Recharge did not reflect in account.,Billing,Billing,Billing,Technical
+T0107,Account closure,Remote is not responding.,Technical,Technical,Technical,Account
+T0108,Internet connectivity,No signal since this morning.,Technical,Technical,Technical,Technical
+T0109,Channel not working,Want to upgrade to premium plan.,Technical,Technical,Technical,Technical
+T0110,Remote control problem,Remote is not responding.,Technical,Technical,Technical,Technical
+T0111,New connection request,Wrong amount charged on my card.,Billing,Billing,Billing,Account
+T0112,Internet connectivity,Remote is not responding.,Technical,Technical,Technical,Technical
+T0113,Set-top box issue,Want to upgrade to premium plan.,Technical,Technical,Technical,Technical
+T0114,Remote control problem,Set-top box is frozen.,Technical,Technical,Technical,Technical
+T0115,Channel not working,Requesting a new connection.,Technical,Technical,Technical,Technical
+T0116,Channel not working,Want to upgrade to premium plan.,Technical,Technical,Technical,Technical
+T0117,Plan upgrade request,Please close my account.,Account,Account,Account,Account
+T0118,Set-top box issue,Want to upgrade to premium plan.,Technical,Technical,Technical,Technical
+T0119,Service interruption,Set-top box is frozen.,Technical,Technical,Technical,Technical
+T0120,Recharge failed,Some channels are missing.,Billing,Billing,Billing,Recharge
+T0121,Billing dispute,Set-top box is frozen.,Billing,Billing,Billing,Billing
+T0122,Billing dispute,Some channels are missing.,Billing,Billing,Billing,Billing
+T0123,Plan upgrade request,Please close my account.,Account,Account,Account,Account
+T0124,Plan upgrade request,Remote is not responding.,Technical,Technical,Technical,Account
+T0125,Recharge failed,Want to upgrade to premium plan.,Billing,Billing,Billing,Recharge
+T0126,Internet connectivity,Please close my account.,Technical,Technical,Technical,Technical
+T0127,Account closure,Remote is not responding.,Technical,Technical,Technical,Account
+T0128,Plan upgrade request,Internet keeps disconnecting.,Technical,Technical,Technical,Account
+T0129,Recharge failed,Recharge did not reflect in account.,Billing,Billing,Billing,Recharge
+T0130,Internet connectivity,Want to upgrade to premium plan.,Technical,Technical,Technical,Technical
+T0131,Account closure,Wrong amount charged on my card.,Billing,Billing,Billing,Account
+T0132,Billing dispute,Requesting a new connection.,Billing,Billing,Billing,Billing
+T0133,Channel not working,Wrong amount charged on my card.,Billing,Billing,Billing,Technical
+T0134,Remote control problem,Recharge did not reflect in account.,Billing,Billing,Billing,Technical
+T0135,Billing dispute,No signal since this morning.,Billing,Billing,Billing,Billing
+T0136,Account closure,Internet keeps disconnecting.,Technical,Technical,Technical,Account
+T0137,Channel not working,Want to upgrade to premium plan.,Technical,Technical,Technical,Technical
+T0138,Channel not working,Wrong amount charged on my card.,Billing,Billing,Billing,Technical
+T0139,Remote control problem,Remote is not responding.,Technical,Technical,Technical,Technical
+T0140,New connection request,Wrong amount charged on my card.,Billing,Billing,Billing,Account
+T0141,Plan upgrade request,Please close my account.,Account,Account,Account,Account
+T0142,New connection request,Some channels are missing.,Technical,Technical,Technical,Account
+T0143,Billing dispute,Some channels are missing.,Billing,Billing,Billing,Billing
+T0144,Set-top box issue,Remote is not responding.,Technical,Technical,Technical,Technical
+T0145,Set-top box issue,No signal since this morning.,Technical,Technical,Technical,Technical
+T0146,Set-top box issue,Wrong amount charged on my card.,Billing,Billing,Billing,Technical
+T0147,Set-top box issue,Remote is not responding.,Technical,Technical,Technical,Technical
+T0148,Billing dispute,Set-top box is frozen.,Billing,Billing,Billing,Billing
+T0149,Account closure,Please close my account.,Account,Account,Account,Account
+T0150,Recharge failed,No signal since this morning.,Billing,Billing,Billing,Recharge

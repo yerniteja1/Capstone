@@ -1,0 +1,150 @@
+{
+  "client": {
+    "401": "LLMAuthError: 401 unauthorized",
+    "404": "LLMNotFound: 404 not found",
+    "truncation": {
+      "text": "Bil",
+      "finish_reason": "length"
+    },
+    "memory": {
+      "separate_requests": "I understand your request. How can I help?",
+      "same_request_history": "I understand your request. How can I help?",
+      "note": "mock keys off the first user message only; no real memory"
+    },
+    "rate_limit": {
+      "successful_calls": 30,
+      "recovered_429s": 3,
+      "total_posts": 33
+    }
+  },
+  "classification": {
+    "weak": {
+      "valid_labels": 150,
+      "accuracy_vs_subject": 0.5733,
+      "recovered_429s": 3,
+      "label_counts": {
+        "Technical": 81,
+        "Billing": 51,
+        "Account": 18
+      }
+    },
+    "zero_shot": {
+      "valid_labels": 150,
+      "accuracy_vs_subject": 0.5733,
+      "recovered_429s": 0,
+      "label_counts": {
+        "Technical": 81,
+        "Billing": 51,
+        "Account": 18
+      }
+    },
+    "few_shot": {
+      "valid_labels": 150,
+      "accuracy_vs_subject": 0.5733,
+      "recovered_429s": 0,
+      "label_counts": {
+        "Technical": 81,
+        "Billing": 51,
+        "Account": 18
+      }
+    },
+    "few_shot_errors": 64,
+    "few_shot_error_pairs": [
+      {
+        "gold_label_from_subject": "Account",
+        "few_shot_label": "Billing",
+        "n": 6
+      },
+      {
+        "gold_label_from_subject": "Account",
+        "few_shot_label": "Technical",
+        "n": 23
+      },
+      {
+        "gold_label_from_subject": "Recharge",
+        "few_shot_label": "Billing",
+        "n": 12
+      },
+      {
+        "gold_label_from_subject": "Technical",
+        "few_shot_label": "Account",
+        "n": 4
+      },
+      {
+        "gold_label_from_subject": "Technical",
+        "few_shot_label": "Billing",
+        "n": 19
+      }
+    ]
+  },
+  "pydantic_demo": {
+    "coercion_refund_due_str_true": true,
+    "validation_failures": {
+      "bad_category": "literal_error",
+      "bad_subscriber_id": "value_error"
+    },
+    "scripted_retry_status": "recovered",
+    "scripted_retry_attempts": 3,
+    "always_bad_status": "manual_review"
+  },
+  "extraction": {
+    "rows": 150,
+    "statuses": {
+      "ok": 150
+    },
+    "first_failure_types": {},
+    "refund_due_count": 0,
+    "missing_subscriber_id": 0,
+    "categories": {
+      "General": 150
+    }
+  },
+  "rag_400": {
+    "chunk_size": 400,
+    "overlap": 60,
+    "n_chunks": 6,
+    "top1_accuracy": 1.0,
+    "top3_accuracy": 1.0,
+    "keyword_baseline_accuracy": 1.0,
+    "answerable_top1_sim_range": [
+      0.1891,
+      0.5291
+    ],
+    "unanswerable_top1_sim_range": [
+      0.0,
+      0.1716
+    ],
+    "threshold": 0.1803,
+    "ranges_separable": true,
+    "gap": 0.0175,
+    "unanswerable_rejected": 4,
+    "answerable_wrongly_rejected": 0,
+    "fact_top3_coverage": "12/12",
+    "grounded_fact_coverage": "1/12",
+    "embedding_backend": "hash"
+  },
+  "rag_200": {
+    "chunk_size": 200,
+    "overlap": 30,
+    "n_chunks": 14,
+    "top1_accuracy": 1.0,
+    "top3_accuracy": 1.0,
+    "keyword_baseline_accuracy": 1.0,
+    "answerable_top1_sim_range": [
+      0.2658,
+      0.5235
+    ],
+    "unanswerable_top1_sim_range": [
+      0.0,
+      0.2418
+    ],
+    "threshold": 0.2538,
+    "ranges_separable": true,
+    "gap": 0.024,
+    "unanswerable_rejected": 4,
+    "answerable_wrongly_rejected": 0,
+    "fact_top3_coverage": "12/12",
+    "grounded_fact_coverage": "3/12",
+    "embedding_backend": "hash"
+  }
+}

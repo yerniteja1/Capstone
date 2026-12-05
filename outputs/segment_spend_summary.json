@@ -1,0 +1,207 @@
+{
+  "k_table": [
+    {
+      "k": 2,
+      "inertia": 5388.1266,
+      "silhouette": 0.2454
+    },
+    {
+      "k": 3,
+      "inertia": 4281.3661,
+      "silhouette": 0.2447
+    },
+    {
+      "k": 4,
+      "inertia": 3454.5673,
+      "silhouette": 0.2649
+    },
+    {
+      "k": 5,
+      "inertia": 2905.7841,
+      "silhouette": 0.2625
+    },
+    {
+      "k": 6,
+      "inertia": 2418.8039,
+      "silhouette": 0.2839
+    },
+    {
+      "k": 7,
+      "inertia": 2161.4771,
+      "silhouette": 0.2699
+    },
+    {
+      "k": 8,
+      "inertia": 1967.6562,
+      "silhouette": 0.2676
+    }
+  ],
+  "chosen_k": 4,
+  "profiles": [
+    {
+      "cluster": 0,
+      "size": 586,
+      "mean_tenure": 29.1826,
+      "mean_hours": 29.216,
+      "mean_recharge": 510.3072,
+      "churn_rate": 0.1843,
+      "segment_name": "Established Heavy-Viewing",
+      "recommended_action": "Cross-sell upgrades and add-ons; keep service quality high."
+    },
+    {
+      "cluster": 1,
+      "size": 651,
+      "mean_tenure": 12.232,
+      "mean_hours": 28.7488,
+      "mean_recharge": 763.2965,
+      "churn_rate": 0.2135,
+      "segment_name": "Newer Heavy-Viewing",
+      "recommended_action": "Run onboarding nudges and content recommendations to build viewing habit."
+    },
+    {
+      "cluster": 2,
+      "size": 562,
+      "mean_tenure": 14.4235,
+      "mean_hours": 10.852,
+      "mean_recharge": 473.6441,
+      "churn_rate": 0.2669,
+      "segment_name": "At-Risk",
+      "recommended_action": "Prioritise retention outreach and enable auto-renew before the next cycle."
+    },
+    {
+      "cluster": 3,
+      "size": 601,
+      "mean_tenure": 27.4792,
+      "mean_hours": 11.9834,
+      "mean_recharge": 821.0682,
+      "churn_rate": 0.1947,
+      "segment_name": "Premium",
+      "recommended_action": "Protect with proactive loyalty perks and early plan-renewal reminders."
+    }
+  ],
+  "hypothetical": {
+    "distances": [
+      2.689,
+      1.7992,
+      1.069,
+      2.593
+    ],
+    "manual": 2,
+    "predict": 2,
+    "segment": "At-Risk"
+  },
+  "correlations": [
+    {
+      "pair": "tenure_months vs weekly_viewing_hours",
+      "corr": 0.0055
+    },
+    {
+      "pair": "tenure_months vs monthly_recharge_inr",
+      "corr": -0.0066
+    },
+    {
+      "pair": "tenure_months vs plan_price",
+      "corr": -0.0013
+    },
+    {
+      "pair": "weekly_viewing_hours vs monthly_recharge_inr",
+      "corr": -0.0177
+    },
+    {
+      "pair": "weekly_viewing_hours vs plan_price",
+      "corr": -0.0195
+    },
+    {
+      "pair": "monthly_recharge_inr vs plan_price",
+      "corr": 0.9668
+    }
+  ],
+  "high_corr_pairs": [
+    {
+      "pair": "monthly_recharge_inr vs plan_price",
+      "corr": 0.9668
+    }
+  ],
+  "spend_n": {
+    "non_churned": 1886,
+    "train": 1508,
+    "test": 378
+  },
+  "spend_models": {
+    "linear": {
+      "cv_r2": -0.009642818879764236,
+      "test_r2": -0.021415028581250883,
+      "test_mae": 309.7177373842766,
+      "test_rmse": 353.3326660562846
+    },
+    "ridge": {
+      "best_alpha": 1000,
+      "cv_r2": -0.006041608283376343,
+      "test_r2": -0.01730797230379899,
+      "test_mae": 308.92640572391906,
+      "test_rmse": 352.62158446829653
+    },
+    "lasso": {
+      "best_alpha": 30,
+      "cv_r2": -0.0026262200911936428,
+      "test_r2": -0.01647700883545067,
+      "test_mae": 308.3837426143461,
+      "test_rmse": 352.4775398313896,
+      "zero_coefficients": [
+        "tenure_months",
+        "weekly_viewing_hours",
+        "monthly_recharge_inr",
+        "plan_price",
+        "successful_recharge_count",
+        "failed_recharge_count",
+        "auto_renew_yes"
+      ]
+    }
+  },
+  "stability": {
+    "rows": [
+      {
+        "feature": "tenure_months",
+        "linear_coef_sd": 1.5527,
+        "ridge30_coef_sd": 1.5177
+      },
+      {
+        "feature": "weekly_viewing_hours",
+        "linear_coef_sd": 3.3379,
+        "ridge30_coef_sd": 3.2352
+      },
+      {
+        "feature": "monthly_recharge_inr",
+        "linear_coef_sd": 14.6302,
+        "ridge30_coef_sd": 9.014
+      },
+      {
+        "feature": "plan_price",
+        "linear_coef_sd": 11.7992,
+        "ridge30_coef_sd": 6.3159
+      },
+      {
+        "feature": "successful_recharge_count",
+        "linear_coef_sd": 3.9637,
+        "ridge30_coef_sd": 3.8651
+      },
+      {
+        "feature": "failed_recharge_count",
+        "linear_coef_sd": 2.2187,
+        "ridge30_coef_sd": 2.1842
+      },
+      {
+        "feature": "auto_renew_yes",
+        "linear_coef_sd": 2.9691,
+        "ridge30_coef_sd": 2.8648
+      }
+    ],
+    "mean_sd_linear": 5.781640968525632,
+    "mean_sd_ridge30": 4.142411566162733
+  },
+  "priority": {
+    "rows": 15,
+    "total_risk_inr": 5053.854800000001,
+    "actual_churners": 4
+  }
+}

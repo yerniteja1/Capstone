@@ -1,0 +1,7 @@
+plan_id,plan_name,monthly_price,data_gb,validity_days
+P01,Basic,299,1,30
+P02,Standard,499,2,30
+P03,Premium,799,5,30
+P04,Family,999,8,30
+P05,Sports,599,2,30
+P06,Movies,699,3,30

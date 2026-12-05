@@ -1,0 +1,6 @@
+Tata Play Retention Policy
+1. High-risk subscribers with at least 3 failed recharges are eligible for a setup call and grace extension.
+2. High-risk subscribers with tenure of 12 months or more receive a 15 percent loyalty discount.
+3. Other high-risk subscribers receive a two-month free add-on.
+4. Medium and low risk subscribers receive no retention offer.
+5. All offers must be logged with subscriber ID, risk band and action taken.
